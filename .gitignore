@@ -1,0 +1,17 @@
+.env
+.env.*
+!.env.example
+*.pem
+*.p12
+*.key
+*.sql.gz
+*.sqlite*
+*.log
+.DS_Store
+.idea/
+node_modules/
+*.json
+!manifest.json
+*.backup
+*.csv
+/backups/
